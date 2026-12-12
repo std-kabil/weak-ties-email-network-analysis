@@ -1,0 +1,12 @@
+test,variables,statistic,p_value,n_1,n_2,effect_description
+Mann-Whitney U,common_neighbors: weak vs strong,4528492.5,0.0,4241,4113.0,weak median=11; strong median=23
+Mann-Whitney U,jaccard_overlap: weak vs strong,4021438.5,0.0,4241,4113.0,weak median=0.102041; strong median=0.225191
+Mann-Whitney U,neighborhood_overlap: weak vs strong,4610074.0,1.1428672286447109e-304,4241,4113.0,weak median=0.377049; strong median=0.578947
+Mann-Whitney U,edge_betweenness: weak vs strong,10588915.5,2.128816529861789e-64,4241,4113.0,weak median=9.0631e-05; strong median=6.11597e-05
+Spearman correlation,weight vs common_neighbors,0.3364744604068211,0.0,16064,,rank correlation; edge observations are not independent
+Spearman correlation,weight vs jaccard_overlap,0.37034425551252126,0.0,16064,,rank correlation; edge observations are not independent
+Spearman correlation,weight vs neighborhood_overlap,0.3262228633358905,0.0,16064,,rank correlation; edge observations are not independent
+Spearman correlation,weight vs edge_betweenness,-0.1379125156318902,4.799846278139422e-69,16064,,rank correlation; edge observations are not independent
+Chi-square/Fisher boundary test,tie group vs cross_department,3.047746116591528,9.324381024257834e-128,4241,4113.0,"OR=3.048 [2.777, 3.344]; weak rate=0.754; strong rate=0.502"
+Chi-square/Fisher boundary test,tie group vs cross_community,3.5953376623376623,1.6638859037228968e-178,4241,4113.0,"OR=3.595 [3.285, 3.935]; weak rate=0.646; strong rate=0.337"
+Chi-square/Fisher boundary test,tie group vs local_bridge,5.962997477314658,3.236466531592738e-23,4241,4113.0,"OR=5.963 [3.927, 9.054]; weak rate=0.037; strong rate=0.006"

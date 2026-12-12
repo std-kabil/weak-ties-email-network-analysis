@@ -1,0 +1,11 @@
+metric,value
+nodes,1005.0
+undirected_weighted_edges,16064.0
+directed_weighted_edges,24929.0
+density_undirected,0.031840796019900496
+connected_components,20.0
+largest_component_nodes,986.0
+largest_component_fraction,0.981094527363184
+average_clustering_unweighted,0.3993549664221543
+transitivity,0.26739242877040204
+total_email_volume_nonself,332334.0

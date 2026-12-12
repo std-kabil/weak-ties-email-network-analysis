@@ -1,0 +1,2 @@
+definition,outcome,weak_n,strong_n,weak_rate,strong_rate,rate_difference,odds_ratio,or_ci_low,or_ci_high,chi_square_p,fisher_p,minimum_expected_count
+quartile,cross_community,4241,4113,0.6463098325866541,0.33698030634573306,0.309329526240921,3.5953376623376623,3.285106586000213,3.9348656026294333,7.747920253361782e-176,1.6638859037228968e-178,2031.8830500359109
